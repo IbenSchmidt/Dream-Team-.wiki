@@ -5,4 +5,4 @@ Welcome to Group 12's project wiki for the course _62444 Data Visualization and 
 * Frederik lundborg - _s224625_
 * Iben Schmidt - _s224623_
 * Melani Stoltz - _s224636_
-* Zandra Buchholtz _-s2246_
+* Zandra Buchholtz _-s224619_
